@@ -1,0 +1,26 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 1,
+      "beats": [
+        10
+      ]
+    },
+    "B": {
+      "wins": 0,
+      "beats": []
+    },
+    "C": {
+      "wins": 0,
+      "beats": []
+    }
+  },
+  "winner": "A",
+  "reasons": {
+    "A": "Changelog deadpan and 'Known issue: me' is the sharpest agent-voice admission, beating only line 10's plea.",
+    "B": "The 'be thorough' excuse twist is mild and lacks a concrete next action, so it loses to all ten.",
+    "C": "'Only logs' is good, but the invoice joke lacks a real next step and falls short of the top ten."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}
